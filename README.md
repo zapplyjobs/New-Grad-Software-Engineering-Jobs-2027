@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Wex** | Software Engineer Intern | Illinois - Remote | 17m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wexinc-wexinc-R22545?s=gh-new-grad-software-engineering-jobs-2027) |
-| **CACI** | Cleared Software Engineer Intern - Summer 2027 | Denver CO US | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-331999?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Boeing** | Software Engineer, Missile Defense National Team, C2BMC (Associate, Experienced or Senior) | Colorado Springs, CO | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523578?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Boeing** | Entry-Level Software Engineer–Developer | USA - Richardson, TX | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523382?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Boeing** | Software Engineer–Embedded (Experienced or Lead) | USA - El Segundo, CA | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527287?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Wex** | Software Engineer Intern | Illinois - Remote | 24m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wexinc-wexinc-R22545?s=gh-new-grad-software-engineering-jobs-2027) |
+| **CACI** | Cleared Software Engineer Intern - Summer 2027 | Denver CO US | 25m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-331999?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Boeing** | Software Engineer, Missile Defense National Team, C2BMC (Associate, Experienced or Senior) | Colorado Springs, CO | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523578?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Boeing** | Entry-Level Software Engineer–Developer | USA - Richardson, TX | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523382?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Boeing** | Software Engineer–Embedded (Experienced or Lead) | USA - El Segundo, CA | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026527287?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Software Engineering Intern (Summer 2027) | RI-PORTSMOUTH-PS1 | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01876065?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Software Development Intern (Summer 2027) | MA-TEWKSBURY-TB3 | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890492?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Full Stack Software Engineer I (Onsite) | CA-SAN DIEGO-SD1 | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01881492?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -384,7 +384,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335455?s=gh-new-grad-software-engineering-jobs-2027) |
+| **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | 25m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335455?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Marvell** | Software/Firmware Engineer - Early Career | Santa Clara, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604933?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Opendoor** | IT Systems Specialist | Miami, FL | Date unknown |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-opendoor-3b58b59e-7245-478b-8941-7ac2ec7035dd?s=gh-new-grad-software-engineering-jobs-2027) |
 | **General Atomics** | Intern - Systems Engineer | Englewood, Colorado | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5238036?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -515,10 +515,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nightwing** | Cyber Engineering Internship | VA543: 22270 Pacific Boulevard,... | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102294?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Nightwing** | Cyber Engineering Intern | SC102: 10 Patewood Drive Suite... | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102293?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Wex** | IT Undergraduate Student | Georgia - Remote | 17m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-new-grad-software-engineering-jobs-2027) |
-| **CACI** | Engineering Intern - Summer 2027 | Sterling, VA, US | 29m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332653?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Nightwing** | Cyber Engineering Internship | VA543: 22270 Pacific Boulevard,... | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102294?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Nightwing** | Cyber Engineering Intern | SC102: 10 Patewood Drive Suite... | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102293?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Wex** | IT Undergraduate Student | Georgia - Remote | 24m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-wexinc-wexinc-R22553?s=gh-new-grad-software-engineering-jobs-2027) |
+| **CACI** | Engineering Intern - Summer 2027 | Sterling, VA, US | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332653?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Apple** | Engineering Project Manager, Customer Systems Platform Services | Sunnyvale | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200695847?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Kroger** | Spring 2027 Engineering Intern-Supply Chain | Denver, CO, United States | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-kroger-251707?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intel** | Manufacturing Equipment Technician (MTE) - Back End Nights Shift - Shift 6 | US, Arizona, Phoenix | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0288167?s=gh-new-grad-software-engineering-jobs-2027) |
