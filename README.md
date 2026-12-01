@@ -275,7 +275,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **JLL** | Automation Engineering Apprentice | Jacksonville, FL | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ542001?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Junior Cloud/SecDevOps Engineer | Clarksburg, WV | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00197888?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Jabil** | Cybersecurity Incident Response (CIRT) - Internship | St. Petersburg/Tampa, FL | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473107?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Jabil** | Cybersecurity Incident Response (CIRT) - Internship | St. Petersburg/Tampa, FL | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473107?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CoStar Group** | Security Engineer Intern - Arlington, VA | VA Arlington | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-costar-costar-campus-R39727?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NREL** | Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G | Golden, CO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14555?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NREL** | Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity | Golden, CO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nrel-nlr-R14563?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -515,7 +515,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 10m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 16m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8383312?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Robinhood** | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8383411?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Nightwing** | Cyber Engineering Internship | VA543: 22270 Pacific Boulevard,... | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102294?s=gh-new-grad-software-engineering-jobs-2027) |
