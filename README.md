@@ -384,7 +384,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **CACI** | Junior Systems Engineer | Sarasota, FL, US | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335587?s=gh-new-grad-software-engineering-jobs-2027) |
+| **CACI** | Junior Systems Engineer | Sarasota, FL, US | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335587?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Trimble** | Firmware Engineering Intern | OH, Dayton | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58163?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335455?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Visa** | Systems Engineer Intern - Summer 2027, Austin, TX | Austin, TX | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-visa-visa-REF091124W?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -515,8 +515,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GDIT** | OPSEC Technical Analyst I | USA CO Colorado Springs | 7m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232889?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Capital One** | Associate, Tech Operations | Plano, TX | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006642?s=gh-new-grad-software-engineering-jobs-2027) |
+| **GDIT** | OPSEC Technical Analyst I | USA CO Colorado Springs | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232889?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Capital One** | Associate, Tech Operations | Plano, TX | 27m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-capitalone-capital-one-R1006642?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Google** | Technical Infrastructure Accounting Advisor | United States | Date unknown | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/google-104576837236990662?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-robinhood-8383312?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -524,7 +524,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-snorkelai-6275141004?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Apple** | Engineering Project Manager, Customer Systems Platform Services | Sunnyvale | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200695847?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Anduril** | Manufacturing Specialist | Costa Mesa, California, United... | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-andurilindustries-5198272007?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Apple** | Software & Tools Engineering Project Manager | Austin | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200697096?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Apple** | Software & Tools Engineering Project Manager | Austin | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200697096?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Nightwing** | Cyber Engineering Internship | VA543: 22270 Pacific Boulevard,... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102294?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Nightwing** | Cyber Engineering Intern | SC102: 10 Patewood Drive Suite... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nwis-nw-JR102293?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NVIDIA** | Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 | US, CA, Santa Clara | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2029332?s=gh-new-grad-software-engineering-jobs-2027) |
