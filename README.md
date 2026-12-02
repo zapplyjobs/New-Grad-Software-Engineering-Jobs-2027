@@ -69,7 +69,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Leidos** | Software Engineering & AI Intern | 6314 RemoteTeleworker US | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00196220?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Software Engineering Co-op (Summer /Fall 2027) | IA-CEDAR RAPIDS | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01879739?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Embedded Security Software Engineer I (Onsite) | AZ-TUCSON | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01881370?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote US | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-affirm-8221921003?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote US | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-affirm-8221921003?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intuitive** | Software Engineering Intern | Sunnyvale, CA | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164668929?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intuitive** | Embedded Software Engineering Intern | Sunnyvale, CA | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000164668489?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Software Engineer Asc - Early Career | King of Prussia, PA | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477266764?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -274,9 +274,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Zoetis** | Information Security Intern | Parsippany | 25m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021994?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Zoetis** | Information Security Intern | Parsippany | 30m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021994?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Cyber Systems Security Engineering | Orlando, FL | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478146412?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Apple** | Database Systems SRE, ASE Coordination SRE | Seattle | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Apple** | Database Systems SRE, ASE Coordination SRE | Seattle | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-software-engineering-jobs-2027) |
 | **JLL** | Automation Engineering Apprentice | WINDSOR, CT | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ531532?s=gh-new-grad-software-engineering-jobs-2027) |
 | **T-Mobile** | Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship | Atlanta, Georgia | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384368?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Amentum** | Spring 2027 Internship - Cybersecurity | TX-Houston | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176150?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -516,7 +516,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GDIT** | Network Infrastructure Technician - Tier 1 | USA FL MacDill AFB | 14m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231573?s=gh-new-grad-software-engineering-jobs-2027) |
+| **GDIT** | Network Infrastructure Technician - Tier 1 | USA FL MacDill AFB | 19m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231573?s=gh-new-grad-software-engineering-jobs-2027) |
 | **ABB** | Multiphysics & Engineering Intern- Summer 2027 | USA, NC, Raleigh | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00048430?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Digital Technology Intern (Summer 2027) | AZ-TUCSON | 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01871049?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Snorkel AI** | Research Internship — RL | San Francisco, CA (Hybrid) | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-snorkelai-6277005004?s=gh-new-grad-software-engineering-jobs-2027) |
