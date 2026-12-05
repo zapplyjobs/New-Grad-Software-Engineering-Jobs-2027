@@ -16,9 +16,9 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-1997-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-1999-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/Infrastructure%20%26%20Security-198-2F81F7?style=flat&logo=briefcase" height="30" alt="Infrastructure & Security">
-  <img src="https://img.shields.io/badge/Companies-374-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-375-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -66,10 +66,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **RTX** | HWIL Software Engineer I | AZ-TUCSON | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01874565?s=gh-new-grad-software-engineering-jobs-2027) |
-| **T-Mobile** | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-software-engineering-jobs-2027) |
-| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384169?s=gh-new-grad-software-engineering-jobs-2027) |
+| **T-Mobile** | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384364?s=gh-new-grad-software-engineering-jobs-2027) |
+| **T-Mobile** | Summer 2027 Software Engineering Intern | Atlanta, Georgia | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384169?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Affirm** | Software Engineer I, Backend | Remote US | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-affirm-8222697003?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Twitch** | Software Engineer I, Ads | San Francisco, CA | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Twitch** | Software Engineer I, Ads | San Francisco, CA | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NCR Voyix** | Software Engineer Intern | ATLANTA, GA, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ncr-ext-us-R0158553?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Boeing** | Software Engineer–Developer, Phantom Works Weapons (Associate or Experienced) | Saint Charles, MO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026517300?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Ancestry** | Software Engineer – Observability, Co-op | Draper, Utah | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ancestry-careers-R003434?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -277,8 +277,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GlobalFoundries** | Fab Automation Engineer (2027 New College Graduate) | USA - Vermont - Essex Junction | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604700?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Booz Allen Hamilton** | Cybersecurity Firmware Engineer, Junior | Rome, NY | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254601?s=gh-new-grad-software-engineering-jobs-2027) |
 | **State Street** | Junior AI QA Engineer, Senior Associate | Burlington Massachusetts | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-798786?s=gh-new-grad-software-engineering-jobs-2027) |
-| **JLL** | Automation Engineering Apprentice | WINDSOR, CT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ522476?s=gh-new-grad-software-engineering-jobs-2027) |
-| **JLL** | Automation Engineering Apprentice | North Haven, CT | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ550736?s=gh-new-grad-software-engineering-jobs-2027) |
+| **JLL** | Automation Engineering Apprentice | WINDSOR, CT | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ522476?s=gh-new-grad-software-engineering-jobs-2027) |
+| **JLL** | Automation Engineering Apprentice | North Haven, CT | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ550736?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Zoetis** | Information Security Intern | Parsippany | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021994?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Boeing** | Entry-Level Software Test Engineer | Maryland Heights, MO | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526326?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Boeing** | Site Reliability Engineer (Associate, Experienced, or Senior) | USA - Berkeley, MO | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526579?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -553,6 +553,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eaton** | Site Infrastructure Specialist | Dallas, Texas, USA, 75241 | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-eaton-687240368382?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Amentum** | Cleared Security Escort (Aurora, CO) | CO-Aurora | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176638?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Olsson** | Identity and Access Management Specialist | Lincoln, NE | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-olsson-5498955008?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Aerospace Corporation** | 2027 Defensive Cyber Operations Undergrad Intern | El Segundo, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017011?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Carnegie Mellon University** | Research Assistant - Robotics Institute | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2024585?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2023679?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Carnegie Mellon University** | Pre-Doc Specialist - Robotics Institute | Pittsburgh, PA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2024099?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -583,7 +584,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Northrop Grumman** | 2027 Identity and Access Management Intern | United... | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262639?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Inductive Automation** | Software Support Supervisor (Hybrid) | Folsom, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-inductive-automation-llc-74117d1a-6c34-42d0-a5ef-0147aa9c39fc?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intel** | Compiler Engineer Graduate Intern | US, California, Folsom | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0287520?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Lockheed Martin** | Configuration Management Professional - E2 | Eglin AFB, FL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477932746?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Lockheed Martin** | Configuration Management Professional - E2 | Eglin AFB, FL | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477932746?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Onto Innovation** | Configuration Management Specialist | Milpitas-CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-onto-onto-careers-R-5845?s=gh-new-grad-software-engineering-jobs-2027) |
 | **State Street** | State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations -... | Boston, Massachusetts | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801735?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CME Group** | Cyber Defense Monitoring Internship - Summer 2027 | Chicago | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35072?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Clarios** | Engineering Intern - Red Oak, IA (Summer 2027) | IA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51516?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -602,8 +604,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **KLA** | Software Quality Engineering Intern | Milpitas, CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2642233?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-snorkelai-6275141004?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Micron** | New College Grad - Process Integration Engineer, DRAM | Boise, Idaho, United States of... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-micron-45530223?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Micron** | New College Grad - Process Integration Engineer | Boise, Idaho, United States of... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-micron-45501691?s=gh-new-grad-software-engineering-jobs-2027) |
-| **General Atomics** | UAV Systems Specialist | Poway, California | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/brassring-general-atomics-5240275?s=gh-new-grad-software-engineering-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -690,7 +690,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 1997 current opportunities from 374 companies**
+**🎯 1999 current opportunities from 375 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
