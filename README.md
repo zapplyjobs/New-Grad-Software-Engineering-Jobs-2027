@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **RTX** | HWIL Software Engineer I | AZ-TUCSON | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01874565?s=gh-new-grad-software-engineering-jobs-2027) |
+| **RTX** | HWIL Software Engineer I | AZ-TUCSON | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01874565?s=gh-new-grad-software-engineering-jobs-2027) |
 | **General Motors** | Software Engineer AV HIL Platform and Services (Early Career) | Sunnyvale, California, United... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625139?s=gh-new-grad-software-engineering-jobs-2027) |
 | **General Motors** | Product Software Engineering Designer - NX & CAD Designer | Warren, Michigan, United States... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624033?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NCR Voyix** | Software Engineer Intern | ATLANTA, GA, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-ncr-ext-us-R0158553?s=gh-new-grad-software-engineering-jobs-2027) |
