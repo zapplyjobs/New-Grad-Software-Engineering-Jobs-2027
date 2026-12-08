@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Zebra** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | 19m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104265?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Boeing** | Software Developer, Phantom Works (Experienced or Senior) | Saint Charles, MO | 31m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026517274?s=gh-new-grad-software-engineering-jobs-2027) |
-| **CACI** | Embedded Software Engineering Co-op - Spring 2027 | Danbury, CT, US | 31m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-331368?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Proofpoint** | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | 50m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15092?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Proofpoint** | Software Engineer Intern | Draper, UT | 50m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15093?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Zebra** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | 24m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104265?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Boeing** | Software Developer, Phantom Works (Experienced or Senior) | Saint Charles, MO | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026517274?s=gh-new-grad-software-engineering-jobs-2027) |
+| **CACI** | Embedded Software Engineering Co-op - Spring 2027 | Danbury, CT, US | 36m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-331368?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Proofpoint** | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | 55m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15092?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Proofpoint** | Software Engineer Intern | Draper, UT | 55m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15093?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Systems, Integration and Software Engineer Intern | Atlantic City, NJ | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194152?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Early Career NASA Spacecraft Data Services Web Software Developer | Houston, TX, US | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335816?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Software Engineering Intern - Summer 2027 | Sarasota, FL, US | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332618?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Carnegie Mellon University** | Research Scientists (multiple positions) - Synthetic Biologists and Cell Biologists - AI Science... | Pittsburgh, PA | 10m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2025388?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Carnegie Mellon University** | Research Scientists (multiple positions) - Synthetic Biologists and Cell Biologists - AI Science... | Pittsburgh, PA | 15m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cmu-cmu-2025388?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Intuitive** | Computer Vision Engineering Intern | Sunnyvale, CA | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Intuitive-744000165830379?s=gh-new-grad-software-engineering-jobs-2027) |
 | **KLA** | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2641389?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Coca-Cola** | Data Engineer I | GA - Atlanta | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-coke-coca-cola-careers-R-149380?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -239,7 +239,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Aerospace Corporation** | 2027 Cloud Solutions Engineer / Site Reliability Grad Intern | El Segundo, CA | 20m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017397?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Aerospace Corporation** | 2027 Cloud Solutions Engineer / Site Reliability Grad Intern | El Segundo, CA | 25m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aero-external-R017397?s=gh-new-grad-software-engineering-jobs-2027) |
 | **HPE** | Cloud Engineer Graduate | Sunnyvale, California, United... | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-acjobsite-1218395?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Jabil** | Automation Engineer I | Florence, KY | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2474796?s=gh-new-grad-software-engineering-jobs-2027) |
 | **HPE (University)** | Cloud Engineer Graduate | Sunnyvale, California, United... | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218395?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -462,7 +462,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Oshkosh Corporation** | Project Engineer I | New Hudson, Michigan, United States | 58m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52525?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Oshkosh Corporation** | Project Engineer I | New Hudson, Michigan, United States | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52525?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Cyberspace Operations Planner, Junior | Fort Meade, MD | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194745?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Junior Automation Developer (UiPath) | Alexandria, VA | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00195094?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Entry Level Software Tester | Huntsville, AL | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00196288?s=gh-new-grad-software-engineering-jobs-2027) |
