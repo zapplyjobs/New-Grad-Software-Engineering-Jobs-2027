@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Leidos** | Systems, Integration and Software Engineer Intern | Atlantic City, NJ | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194152?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Leidos** | Systems, Integration and Software Engineer Intern | Atlantic City, NJ | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194152?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Early Career NASA Spacecraft Data Services Web Software Developer | Houston, TX, US | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335816?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Software Engineering Intern - Summer 2027 | Sarasota, FL, US | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-332618?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Samsung Semiconductor** | Intern, Generative AI Software Engineer | San Jose, California, United States | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8227801003?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -352,10 +352,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Nike** | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | 2h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-94431?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Nike** | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-94431?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Systems Engineering Intern - Summer 2027 | Dulles, VA, US | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335770?s=gh-new-grad-software-engineering-jobs-2027) |
 | **General Motors** | Software Systems Engineer, Data Labeling Engineering - Early Career | 2 Locations | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619939?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Amazon.com Services LLC** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) - Technology... | Austin, TX | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0bca1bde-2b85-42cf-a45c-009c227d99a7?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Amazon.com Services LLC** | Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) - Technology... | Austin, TX | 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/amazon-0bca1bde-2b85-42cf-a45c-009c227d99a7?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - Colorado Springs, CO | Colorado Springs, CO | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248368?s=gh-new-grad-software-engineering-jobs-2027) |
 | **HPE (University)** | Systems Engineering Intern | Houston, Texas, United States... | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Caterpillar** | Control Systems Engineering specialist | Clayton, North Carolina | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000403656?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -465,9 +465,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Leidos** | Cyberspace Operations Planner, Junior | Fort Meade, MD | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194745?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Leidos** | Junior Automation Developer (UiPath) | Alexandria, VA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00195094?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Leidos** | Entry Level Software Tester | Huntsville, AL | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00196288?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Leidos** | Cyberspace Operations Planner, Junior | Fort Meade, MD | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00194745?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Leidos** | Junior Automation Developer (UiPath) | Alexandria, VA | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00195094?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Leidos** | Entry Level Software Tester | Huntsville, AL | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00196288?s=gh-new-grad-software-engineering-jobs-2027) |
 | **CACI** | Cyber Data Analysis Engineers | St Louis MO US | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-caci-external-335577?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Boeing** | Audio Visual Programmer Analyst (Experienced, Senior or Lead) | USA - Herndon, VA | 5h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523003?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Apple** | Specialist, Emergency Services - Sensing & Connectivity | Cupertino | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200677975?s=gh-new-grad-software-engineering-jobs-2027) |
