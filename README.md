@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **RTX** | Software Engineer I | MA-MARLBOROUGH-MA2 | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888972?s=gh-new-grad-software-engineering-jobs-2027) |
+| **RTX** | Software Engineer I | MA-MARLBOROUGH-MA2 | 23m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888972?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Citi** | Junior Application Developer | Tampa Florida United States | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261011918?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Citi** | Junior Application Developer | Tampa Florida United States | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261011919?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Software Engineer Asc - Early Career | King of Prussia, PA | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477120212?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -478,7 +478,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | Project Manager, AppleCare Technologies | Sunnyvale | 32m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200694746?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Apple** | Project Manager, AppleCare Technologies | Sunnyvale | 38m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200694746?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Project Engineer Asc - Early Career | Littleton, CO | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478061237?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Project Engineer Asc - Early Career | Littleton, CO | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478060972?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Apple** | Tools and Automation Manager, Vision Products Software | Boulder | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698800?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -560,7 +560,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-WesternDigital-744000165094193?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NVIDIA** | NVIDIA 2027 Summer Internships: Ph.D. Engineering | US, CA, Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2023856?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Jabil** | Plastics Engineering Intern | Clinton, MA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2474282?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Eversource Energy** | 2027 Gas Project Engineering Co-op-January | MA Westborough Technology Dr | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032515?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Eversource Energy** | 2027 Gas Project Engineering Co-op-January | MA Westborough Technology Dr | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-eversource-externalsite-R-032515?s=gh-new-grad-software-engineering-jobs-2027) |
 | **BorgWarner** | Engineering Technician | Arden - North Carolina - USA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-4356?s=gh-new-grad-software-engineering-jobs-2027) |
 | **HP Inc** | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3168142?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Air Liquide** | Control System and E&I Project Engineer | Houston, TX (HO) - Support... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-airliquidehr-airliquideexternalcareer-R10106314?s=gh-new-grad-software-engineering-jobs-2027) |
