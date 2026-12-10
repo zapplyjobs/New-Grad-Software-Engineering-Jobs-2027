@@ -65,11 +65,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **RTX** | Software Engineer I | MA-MARLBOROUGH-MA2 | 11m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888972?s=gh-new-grad-software-engineering-jobs-2027) |
+| **RTX** | Software Engineer I | MA-MARLBOROUGH-MA2 | 18m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888972?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Citi** | Junior Application Developer | Tampa Florida United States | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261011918?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Citi** | Junior Application Developer | Tampa Florida United States | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-citi-2-261011919?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Software Engineer Asc - Early Career | King of Prussia, PA | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477120212?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Lockheed Martin** | Embedded Software Engineering Asc Mgr | Orlando, FL | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478409230?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Lockheed Martin** | Embedded Software Engineering Asc Mgr | Orlando, FL | 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478409230?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California,... | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-waymo-8465430?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Software Engineer Asc - Early Career | Orlando, FL | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477795467?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Esri** | Software Development Engineer I – AI Assistant, ArcGIS Enterprise | Redlands, CA | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-esri-5309833007?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -244,7 +244,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Lockheed Martin** | Classified Cyber Security - E2 | Kirtland AFB, NM | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478329102?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Lockheed Martin** | Classified Cyber Security - E2 | Kirtland AFB, NM | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478329102?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Booz Allen Hamilton** | Information Security Risk Specialist | Arlington, VA | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255014?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Classified Cyber Security - E2 | Hurlburt Field, FL | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478329106?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Classified Cyber Security Sr | Klamath Falls, OR | 17h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478310445?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -478,7 +478,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Apple** | Project Manager, AppleCare Technologies | Sunnyvale | 26m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200694746?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Apple** | Project Manager, AppleCare Technologies | Sunnyvale | 32m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200694746?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Project Engineer Asc - Early Career | Littleton, CO | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478061237?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Project Engineer Asc - Early Career | Littleton, CO | 5h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478060972?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Apple** | Tools and Automation Manager, Vision Products Software | Boulder | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/apple-200698800?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -488,7 +488,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Honeywell** | Project Engr I | Atlanta, GA, United States | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-honeywell-163718?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 | Newark, CA | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290774007?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lockheed Martin** | Multi Functional Info Systems Analyst - Early Career | Fort Worth, TX | 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477502242?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Persona AI** | Intern, Perception Engineer | Pensacola, FL or Houston, TX | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-persona.ai-6ba25521-d9d2-481a-bb68-5385f1939f38?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Persona AI** | Intern, Perception Engineer | Pensacola, FL or Houston, TX | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-persona.ai-6ba25521-d9d2-481a-bb68-5385f1939f38?s=gh-new-grad-software-engineering-jobs-2027) |
 | **State Street** | CDAIO AI Strategy & Product Management, Assistant Vice President | Boston Massachusetts | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-799047?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Boeing** | Software Simulation Engineer (Experienced or Senior) | USA - Oklahoma City, OK | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026530993?s=gh-new-grad-software-engineering-jobs-2027) |
 | **RTX** | Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) | MA-TEWKSBURY-TB2 | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893757?s=gh-new-grad-software-engineering-jobs-2027) |
