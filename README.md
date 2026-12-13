@@ -358,7 +358,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 58m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000398223?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Carrier Global** | Building Automation Systems Engineer Intern - Summer | CAI26: ALC - Chicago, 2400... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-carrier-jobs-30222065?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Amentum** | Intern - Operations Systems Engineering Spring Intern | AL-Huntsville | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177659?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Amentum** | Intern - Systems Engineering MBSE Support Spring Intern | AL-Huntsville | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177653?s=gh-new-grad-software-engineering-jobs-2027) |
