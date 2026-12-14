@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **General Motors** | 2027 Summer Intern – Software Engineer, AV/AI Platform | 3 Locations | 8m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-new-grad-software-engineering-jobs-2027) |
+| **General Motors** | 2027 Summer Intern – Software Engineer, AV/AI Platform | 3 Locations | 13m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Wolverine Trading** | Entry Level C++ Software Engineer | Chicago, Illinois | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-wolve-561847?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Wolverine Trading** | Entry Level C++ Software Engineer (Spring 2027 Graduates) | Chicago, Illinois | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-wolve-561857?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Wolverine Trading** | Entry Level C++ Software Engineer (December 2026 Graduates) | Chicago, Illinois | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/pinpoint-wolve-561870?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -486,9 +486,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Amentum** | Security Coordinator | VA-Virginia Beach | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177763?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Amentum** | Security Coordinator | VA-Virginia Beach | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176983?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Amentum** | Security Coordinator | VA-Virginia Beach | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176982?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Amentum** | Security Coordinator | VA-Virginia Beach | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177763?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Amentum** | Security Coordinator | VA-Virginia Beach | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176983?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Amentum** | Security Coordinator | VA-Virginia Beach | 34m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0176982?s=gh-new-grad-software-engineering-jobs-2027) |
 | **NeuroSpark** | GTM Intern – Developer Relations & Technical Content | Santa Clara, CA | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-neurospark-d6274edb-bd4d-4286-baea-faafb196df42?s=gh-new-grad-software-engineering-jobs-2027) |
 | **APEX Analytix** | Robotic Process Automation Developer Intern (Summer 2027) | Greensboro, NC | First seen 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/rippling-apexanalytix-careers-40e4727d-e132-4de0-89ba-b4fdbd5860a7?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Lunar Outpost** | Simulation Engineering Intern - Summer 2027 | Golden, Colorado | First seen 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/bamboohr-lunaroutpost-390?s=gh-new-grad-software-engineering-jobs-2027) |
