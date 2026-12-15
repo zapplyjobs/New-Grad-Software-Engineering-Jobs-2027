@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Unisys** | Software Engineer Intern | Eagan, MN, United States of America | 23m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Unisys** | Software Engineer Intern | Eagan, MN, United States of America | 28m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-unisys-external-REQ575422?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Leidos** | Software Engineers - AI | Gaithersburg, MD | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-leidos-external-R-00199177?s=gh-new-grad-software-engineering-jobs-2027) |
 | **ColdQuanta** | Summer 2027 Software Engineering Intern | Boulder, Colorado | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-C9C9A6A200?s=gh-new-grad-software-engineering-jobs-2027) |
 | **ColdQuanta** | Summer 2027 Software Engineering Intern | Madison, Wisconsin | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workable-coldquanta-762CA7A812?s=gh-new-grad-software-engineering-jobs-2027) |
