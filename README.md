@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **State Street** | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801232?s=gh-new-grad-software-engineering-jobs-2027) |
-| **State Street** | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801234?s=gh-new-grad-software-engineering-jobs-2027) |
+| **State Street** | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801232?s=gh-new-grad-software-engineering-jobs-2027) |
+| **State Street** | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-statestreet-global-R-801234?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Handshake** | Software Engineer Intern | San Francisco, CA | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-handshake-6741d7db-47e5-4ccf-835c-0abb2d03d774?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Figure AI** | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-figureai-4736969006?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Target** | Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027) | 7000 Target Pkwy N,NCD | 14h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-target-targetcareers-R0000451082?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -258,7 +258,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada, United States | 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-amperesand-4557421009?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Amperesand** | Reliability Engineering Internship Spring 2027 | Reno, Nevada, United States | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-amperesand-4557421009?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Accenture Federal Services** | Junior Cloud Infrastructure Engineer | Colorado Springs, CO | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-accenturefederalservices-4736930006?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Jabil** | Automation Engineer (MDC) Intern | Clinton, MA | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2471651?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Jabil** | Vulnerability Management Specialist | Remote - USA | 14h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2475547?s=gh-new-grad-software-engineering-jobs-2027) |
@@ -369,8 +369,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Boeing** | Software Systems Engineer (Experienced or Senior) | Albuquerque, NM | 19m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528032?s=gh-new-grad-software-engineering-jobs-2027) |
-| **Antares** | Systems Engineering Intern - Summer 2027 | Los Angeles | 10h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Boeing** | Software Systems Engineer (Experienced or Senior) | Albuquerque, NM | 26m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528032?s=gh-new-grad-software-engineering-jobs-2027) |
+| **Antares** | Systems Engineering Intern - Summer 2027 | Los Angeles | 11h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Texas Instruments** | Magnetics Systems Engineering Intern | Dallas, TX, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-texas-instruments-25020908?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Booz Allen Hamilton** | University - 2027 Summer Games Systems Engineer Intern - McLean, VA | McLean, VA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0255229?s=gh-new-grad-software-engineering-jobs-2027) |
 | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2026913?s=gh-new-grad-software-engineering-jobs-2027) |
