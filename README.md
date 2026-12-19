@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Uber** | Software Engineering Intern (PhD) | San Francisco, CA, United States | 16h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243?utm_source=zapply) |
+| **Uber** | Software Engineering Intern (PhD) | San Francisco, CA, United States | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243?utm_source=zapply) |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/twitch/jobs/8993679002?utm_source=zapply) |
 | **Apex Technology** | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles | 20h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064?utm_source=zapply) |
 | **Rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334&utm_source=zapply) |
@@ -505,7 +505,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Schweitzer Engineering Laboratories** | Engineering Intern | Colorado Lakewood | First seen 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1?utm_source=zapply) |
 | **Forward Networks** | UI Engineer Intern | Santa Clara | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003?utm_source=zapply) |
-| **Eulerity** | Forward Deployed Engineer Intern | New York, New York | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/eulerity/jobs/4737533006?utm_source=zapply) |
+| **Eulerity** | Forward Deployed Engineer Intern | New York, New York | 21h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/eulerity/jobs/4737533006?utm_source=zapply) |
 | **Alarm.com** | Device Engineer I | Tysons, Virginia | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/alarmcom/jobs/8967389002?utm_source=zapply) |
 | **Esri** | DevSecOps Engineer I | Redlands, CA | 23h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.esri.com/careers/5316256007?gh_jid=5316256007&utm_source=zapply) |
 | **Pacific Fusion** | Summer 2027 Pulsed Power Engineering Internship | Los Lunas, NM | 23h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009?utm_source=zapply) |
