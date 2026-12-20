@@ -500,8 +500,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **AMETEK** | Lancaster Engineering Intern Hamilton Precision Metals PA 17601 | Lancaster, US | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Lancaster-Engineering-Intern-Hamilton-Precision-Metals-PA-17601/1443019500/?utm_source=zapply) |
-| **AMETEK** | Eighty Four Engineering Intern Eighty Four, PA PA 15330 | Eighty Four, US | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply) |
+| **AMETEK** | Lancaster Engineering Intern Hamilton Precision Metals PA 17601 | Lancaster, US | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Lancaster-Engineering-Intern-Hamilton-Precision-Metals-PA-17601/1443019500/?utm_source=zapply) |
+| **AMETEK** | Eighty Four Engineering Intern Eighty Four, PA PA 15330 | Eighty Four, US | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply) |
 | **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=zapply) |
 | **LabCorp** | Application Security Strategist | Durham, NC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Sr-Lead-Security-Engineer_2617053?utm_source=zapply) |
 | **Schweitzer Engineering Laboratories** | Engineering Intern | Colorado Lakewood | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1?utm_source=zapply) |
