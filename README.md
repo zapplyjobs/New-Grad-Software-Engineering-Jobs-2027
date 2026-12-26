@@ -16,9 +16,9 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-1860-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-1858-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-198-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
-  <img src="https://img.shields.io/badge/Companies-436-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-434-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -357,12 +357,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Amentum** | Spring 2027 Internship - Cybersecurity | TX-Houston | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150?utm_source=zapply) |
 | **NREL** | Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G | Golden, CO | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555?utm_source=zapply) |
 | **NREL** | Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity | Golden, CO | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563?utm_source=zapply) |
+| **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310?utm_source=zapply) |
 | **Nissan** | Cyber Security Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Cyber-Security-Intern---Summer-2027---Smyrna--TN_R00214879?utm_source=zapply) |
 | **Copart** | QA Engineering Intern | Dallas, TX - Headquarters | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR109671?utm_source=zapply) |
 | **Copart** | Vulnerability Management Engineering Intern | Dallas, TX - Headquarters | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639?utm_source=zapply) |
 | **Copart** | SDET Intern | Dallas, TX - Headquarters | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/SDET-Intern_JR112006?utm_source=zapply) |
 | **Bracco** | Product Security Engineering Intern | USA, Eden Prairie, Minnesota, 55344 | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318?utm_source=zapply) |
-| **Expedia Group** | Security Engineering Intern - 2027 - Seattle | Washington - Seattle | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Security-Engineering-Intern---2027---Seattle_R-110310?utm_source=zapply) |
 | **CoStar Group** | Security Engineer Intern - Richmond, VA | VA Richmond | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://costar.wd1.myworkdayjobs.com/en-US/Costar_Campus/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726?utm_source=zapply) |
 | **Blue Origin** | Summer 2027 Test Engineering Internship - Graduate | Van Horn, TX | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Van-Horn-TX/Summer-2027-Test-Engineering-Internship---Graduate_R71432?utm_source=zapply) |
 | **Blue Origin** | Summer 2027 Test Engineering Internship - Undergraduate | Greater Seattle Area | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Test-Engineering-Internship---Undergraduate_R71433?utm_source=zapply) |
@@ -451,11 +451,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Texas Instruments** | Magnetics Systems Engineering Intern | Santa Clara, CA, United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327?utm_source=zapply) |
 | **Starfish Space** | Satellite Systems Engineering Intern | Tukwila, Washington | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d?utm_source=zapply) |
 | **AMD** | Fellow Firmware Engineering | Santa Clara, CA, United States | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://careers-amd.icims.com/jobs/96389/login?utm_source=zapply) |
-| **ASML** | Internship-Firmware Engineer | San Jose, CA, USA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390?utm_source=zapply) |
 | **Samsung Semiconductor** | Intern, AI Storage Systems Engineering | San Jose, California, United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003?utm_source=zapply) |
 | **Texas Instruments** | Systems Engineering Intern -MEMS | Dallas, TX, United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337?utm_source=zapply) |
 | **Jabil** | Systems Engineering Intern | St. Petersburg/Tampa, FL | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Systems-Engineering-Intern_J2472022?utm_source=zapply) |
 | **Formlabs** | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896&utm_source=zapply) |
+| **ASML** | Internship-Firmware Engineer | San Jose, CA, USA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390?utm_source=zapply) |
 | **Trimble** | Firmware Engineering Intern | OH, Dayton | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163?utm_source=zapply) |
 | **ABB** | Systems Engineering Intern – Summer 2027 | USA, OH, Cleveland | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-OH-Cleveland/Systems-Engineering-Intern---Summer-2027_JR00047388?utm_source=zapply) |
 | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/RF-Systems-Engineering-Intern---Summer-2027_335455?utm_source=zapply) |
@@ -582,13 +582,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Memphis, TN | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002&utm_source=zapply) |
 | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/kodiak/jobs/4560162009?utm_source=zapply) |
 | **Eurofins** | SAP Master Data Specialist | West Point, PA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000168306179?utm_source=zapply) |
-| **TD Bank** | Mac OS Engineer I (US) | Mount Laurel, New Jersey | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Mac-OS-Engineer-I--US-_R_1522527-1?utm_source=zapply) |
 | **US Conec** | Engineering Intern - Summer 2027 | Fort Worth, Texas, United States | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/usconec/jobs/4561943009?utm_source=zapply) |
 | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United... | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motional.com/open-positions/?gh_jid=8240616003&utm_source=zapply#/8240616003) |
 | **Baxter International** | Intern - Embedded Software - R&D | Raleigh, North Carolina | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1?utm_source=zapply) |
 | **Baxter International** | Intern - R&D - Embedded Software | Round Lake, Illinois | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1?utm_source=zapply) |
 | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania,... | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motional.com/open-positions/?gh_jid=8238599003&utm_source=zapply#/8238599003) |
 | **SharkNinja** | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006?utm_source=zapply) |
+| **TD Bank** | Mac OS Engineer I (US) | Mount Laurel, New Jersey | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Mac-OS-Engineer-I--US-_R_1522527-1?utm_source=zapply) |
 | **Plexus** | Intern - Digital Engineer (Fall 2027) | Neenah, WI | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064?utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
 | **General Atomics** | Intern - Configuration Management | Poway, California | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240654&utm_source=zapply) |
@@ -708,7 +708,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 1860 current opportunities from 436 companies**
+**🎯 1858 current opportunities from 434 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
