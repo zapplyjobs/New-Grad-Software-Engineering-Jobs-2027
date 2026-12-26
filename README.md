@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-386-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-383-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-41-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-119-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **HPE** | Software Engineer I | Sunnyvale, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543?utm_source=zapply) |
-| **HPE** | Software Engineer I | Sunnyvale, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541?utm_source=zapply) |
+| **HPE** | Software Engineer I | Sunnyvale, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2?utm_source=zapply) |
+| **HPE** | Software Engineer I | Sunnyvale, California, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
 | **Parsons** | Junior Software Developer - TS/SCI | VA, Herndon, R182648 | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Herndon/Junior-Software-Developer---TS-SCI_R182648?utm_source=zapply) |
 | **Boom Supersonic** | Software Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc?utm_source=zapply) |
@@ -81,8 +81,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **American Express** | Software Engineers | Phoenix, AZ, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018503?utm_source=zapply) |
 | **American Express** | Software Engineers | Sunrise, FL, United States | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018508?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Marketplace | New York- | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242781003?utm_source=zapply) |
-| **Ciena** | Software Engineer - New Grad | Atlanta | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779?utm_source=zapply) |
 | **M&T Bank** | 2027 Technology Development Program - Cloud Platform Engineering | Buffalo, NY | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Platform-Engineering_R93194?utm_source=zapply) |
+| **Ciena** | Software Engineer - New Grad | Atlanta | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779?utm_source=zapply) |
 | **Rocket Companies** | Software Engineer I | Detroit, MI | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | King of Prussia, PA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478132136?utm_source=zapply) |
 | **Starbucks** | full stack engineer I, Data & AI Experience Engineering (Seattle, WA) | 2401 Utah Ave S #800, Seattle,... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082499488?utm_source=zapply) |
@@ -270,11 +270,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **D. E. Shaw** | All Positions in Systems | New York | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/all-positions-in-systems-3480?utm_source=zapply) |
 | **Boom Supersonic** | Integration Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/545823c3-76b5-4a95-bbfc-3b3c07f65129?utm_source=zapply) |
 | **ByteDance** | Student Researcher - (Seed Model - Infra - Compiler) - 2026 Start (PhD) | San Jose, California | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670317975513794869?utm_source=zapply) |
-| **ByteDance** | System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start | San Jose, California | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7668461589331642677?utm_source=zapply) |
 | **ByteDance** | Backend Inference Runtime Engineer Graduate (AML Inference) - 2027 Start | San Jose, California | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7669789046777940229?utm_source=zapply) |
+| **ByteDance** | Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start | San Jose, California | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7668484998475663621?utm_source=zapply) |
 | **Apple** | Junior 3D Production Artist, Vision Products Software | Sunnyvale | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.apple.com/en-us/details/200702849/junior-3d-production-artist-vision-products-software?utm_source=zapply) |
-| **Nike** | Product Information Analyst I | Beaverton, Oregon | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178?utm_source=zapply) |
 | **Guidehouse** | Manual Tester | Remote | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Manual-Tester_47083?utm_source=zapply) |
+| **Nike** | Product Information Analyst I | Beaverton, Oregon | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://nike.wd1.myworkdayjobs.com/NKE/job/Beaverton-Oregon/Product-Information-Analyst-I_R-99178?utm_source=zapply) |
 | **GitLab** | Engineering & Product Enablement Partner | United States of America | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8998998002?utm_source=zapply) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002&utm_source=zapply) |
 | **Amentum** | SW Developer - Junior (Team 09) | DC-Washington | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179083?utm_source=zapply) |
@@ -450,7 +450,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 386 current opportunities from 119 companies**
+**🎯 383 current opportunities from 119 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
