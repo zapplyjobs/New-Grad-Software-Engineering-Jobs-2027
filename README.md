@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Software Engineer, Robotaxi (Summer 2027) | AUSTIN, TX, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291830?utm_source=zapply) |
-| **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291577?utm_source=zapply) |
+| **Tesla** | Internship, Software Engineer, Robotaxi (Summer 2027) | AUSTIN, TX, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291830?utm_source=zapply) |
+| **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | PALO ALTO, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291577?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineering Intern | Orlando, FL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478761923?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineering Intern | Orlando, FL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478758564?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
@@ -288,7 +288,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170?utm_source=zapply) |
-| **Tesla** | Internship, Manufacturing Test Engineering, Software (Summer 2027) | Palo Alto, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291706?utm_source=zapply) |
+| **Tesla** | Internship, Manufacturing Test Engineering, Software (Summer 2027) | Palo Alto, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291706?utm_source=zapply) |
 | **Parsons** | Wing Information Security Support (Located in Qatar) | Remote (Any Location), R185875 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Qatar-_R185875?utm_source=zapply) |
 | **Trace3** | DevOps | United States | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/trace3/jobs/596239?gh_jid=596239&utm_source=zapply) |
 | **ByteDance** | Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start | San Jose, California | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7673617571165620533?utm_source=zapply) |
@@ -398,7 +398,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
+| **Tesla** | Internship, Firmware Engineer, New Programs Engineering (Summer 2027) | FREMONT, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291785?utm_source=zapply) |
 | **Tesla** | Internship, Drive Systems Engineering, Fault Response (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292191?utm_source=zapply) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | First seen 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670773781477394741?utm_source=zapply) |
 | **Boeing** | Software Systems Engineer (Associate or Experienced) | USA - Seal Beach, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seal-Beach-CA/Software-Systems-Engineer--Associate-or-Experienced-_JR2026523046-1?utm_source=zapply) |
@@ -522,7 +522,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, CAE Engineer, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291767?utm_source=zapply) |
+| **Tesla** | Internship, CAE Engineer, Drive Systems (Summer 2027) | Palo Alto, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/291767?utm_source=zapply) |
 | **GDIT** | Technical Control Specialist | USA TN Arnold AFB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TN-Arnold-AFB/Technical-Control-Specialist_RQ234520-2?utm_source=zapply) |
 | **Tesla** | Internship, Software Integration Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/292366?utm_source=zapply) |
 | **Parsons** | Drainage Engineering Intern - Summer 2027 | VA, Centreville, R187149 | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---VA-Centreville/Drainage-Engineering-Intern---Summer-2027_R187149-1?utm_source=zapply) |
