@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-369-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-370-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-41-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-118-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
+| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 13h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
@@ -83,8 +83,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **American Express** | Software Engineers | Sunrise, FL, United States | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018508?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Marketplace | New York- | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242781003?utm_source=zapply) |
 | **M&T Bank** | 2027 Technology Development Program - Cloud Platform Engineering | Buffalo, NY | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Platform-Engineering_R93194?utm_source=zapply) |
-| **Rocket Companies** | Software Engineer I | Detroit, MI | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975?utm_source=zapply) |
 | **Ciena** | Software Engineer - New Grad | Atlanta | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Senior-Software-Engineer_R030779?utm_source=zapply) |
+| **Rocket Companies** | Software Engineer I | Detroit, MI | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975?utm_source=zapply) |
 | **Boeing** | Software Engineer (Associate or Experienced) | USA - Chantilly, VA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1?utm_source=zapply) |
 | **Boeing** | Software Engineer (Experienced or Senior)   Advanced Ground Architecture (AGA) | Seal Beach, CA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seal-Beach-CA/Software-Engineer--Experienced-or-Senior----Advanced-Ground-Architecture--AGA-_JR2026529280?utm_source=zapply) |
 | **Boeing** | Real-Time Software Engineer (Associate or Experienced) | USA - Saint Charles, MO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Saint-Charles-MO/Real-Time-Software-Engineer--Associate-or-Experienced-_JR2026530971-1?utm_source=zapply) |
@@ -278,9 +278,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tesla** | Paint Prepper | Pinellas Park, FL, United States | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293017?utm_source=zapply) |
 | **Accenture Federal Services** | Zero Trust Practitioner | Washington, DC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4738360006?gh_jid=4738360006&utm_source=zapply) |
 | **Shield AI** | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA, US | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d?utm_source=zapply) |
+| **Marvell** | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=zapply) |
 | **Arch Capital Group** | Claims Data Integrity and Quality Specialist | Home Base, NJ | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Home-Base-NJ/Claims-Data-Integrity-and-Quality-Specialist_R26_1397?utm_source=zapply) |
 | **Eaton** | Infrastructure Specialist | South Milwaukee, Wisconsin,... | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eaton.eightfold.ai/careers/job/687240819840?utm_source=zapply) |
-| **Marvell** | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=zapply) |
 | **BeyondTrust** | Security Researcher | Remote Canada  Remote United... | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8507063?utm_source=zapply) |
 | **Microsoft** | Solution Engineering-Apps & AI-CTJ-Secret | Reston, Virginia, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557113765?utm_source=zapply) |
 | **Boeing** | Audio Visual Programmer Analyst (Experienced, Senior or Lead) | USA - Herndon, VA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Herndon-VA/Audio-Visual-Programmer-Analyst--Experienced--Senior-or-Lead-_JR2026523003-1?utm_source=zapply) |
@@ -445,7 +445,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 369 current opportunities from 118 companies**
+**🎯 370 current opportunities from 118 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
