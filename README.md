@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Guidehouse** | Software Developers | VA, McLean | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
-| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
+| **Guidehouse** | Software Developers | VA, McLean | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
+| **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543?utm_source=zapply) |
 | **HPE** | Software Engineer I | Sunnyvale, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
@@ -252,7 +252,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 7m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
+| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **GDIT** | Technical Control Specialist | USA TN Arnold AFB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TN-Arnold-AFB/Technical-Control-Specialist_RQ234520-2?utm_source=zapply) |
 | **D. E. Shaw** | Founder's Office: InfoSec Generalist | New York | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/founder-s-office-infosec-generalist-5766?utm_source=zapply) |
