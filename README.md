@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-338-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-342-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-40-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-108-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -131,7 +131,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/twitch/jobs/8971865002?utm_source=zapply) |
 | **Relativity Space** | Software Engineer I | Long Beach, California, United... | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002&utm_source=zapply) |
 | **Smartsheet** | Software Engineer I (Remote Eligible) | -REMOTE, USA- | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/smartsheet/jobs/8347710?utm_source=zapply) |
-| **IXL Learning** | Software Engineer, New Grad | San Mateo, CA | 2026-10-07 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.ixl.com/company/jobs?gh_jid=8862043002&utm_source=zapply) |
 | **IMC Trading** | Software Engineer, Early Career | Chicago, United States | 2026-09-30 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/imc/jobs/4796143101?utm_source=zapply) |
 | **SeatGeek** | Software Engineer - New Grad | New York, New York | 2026-09-23 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://seatgeek.com/jobs/8227548?gh_jid=8227548&utm_source=zapply) |
 | **Anduril** | 2027 Early Career Flight Software Engineer | Costa Mesa, California, United... | 2026-09-02 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007&utm_source=zapply) |
@@ -247,11 +246,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
+| **S&P Global** | IMPACT Graduate - ETSS | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2?utm_source=zapply) |
+| **S&P Global** | IMPACT Graduate - Consulting - Houston | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Consulting---Houston_333547-2?utm_source=zapply) |
+| **S&P Global** | IMPACT Graduate - Product | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Product_333546-1?utm_source=zapply) |
 | **Eurofins** | QC Sample Management Team Lead - (Night Shift, Tuesday - Saturday) | Rensselaer, NY | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169173919?utm_source=zapply) |
 | **Wellmark, Inc.** | Data Wrangler | Des Moines, IA | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599?utm_source=zapply) |
 | **LangChain** | Deployed Engineer (Early Career- SF) | San Francisco, CA | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522?utm_source=zapply) |
 | **Agile Defense** | Information Assurance & Compliance Specialist I | Fort Bragg, NC | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/agile-defense/b314f9ae-2ab3-4c5f-94a8-46194cc4fe4e?utm_source=zapply) |
-| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
 | **Vertiv** | Customer Engineer I - Syracuse, NY | Rochester, NY, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293588?utm_source=zapply) |
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, Colorado | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/132475BR/Engineer-I-Embedded-Software?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
@@ -281,7 +282,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BeyondTrust** | Security Researcher | Remote Canada  Remote United... | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8507063?utm_source=zapply) |
 | **CACI** | Software Tester | Washington, DC, US | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Software-Tester_336392?utm_source=zapply) |
 | **Microsoft** | Solution Engineering-Apps & AI-CTJ-Secret | Reston, Virginia, United States | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557113765?utm_source=zapply) |
-| **SAIC** | Software Systems Integration SME | San Diego, CA, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2617944?utm_source=zapply) |
 | **EXL** | IBM Z Storage Administrator | Buffalo, New York, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23900?utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Southaven, MS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002&utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Memphis, TN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002&utm_source=zapply) |
@@ -308,13 +308,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Doctors Without Borders** | Development Officer, Foundations | New York, New York, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/msfcareers/jobs/5513919008?utm_source=zapply) |
 | **City of Philadelphia** | IT Command Center Technician | Philadelphia, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167704720?utm_source=zapply) |
 | **CACI** | Mission IT Operator | Las Cruces, NM, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Las-Cruces-NM-US/Mission-IT-Operator_336221?utm_source=zapply) |
+| **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 | **Saalex Solutions** | Computer Systems Analyst I | Camarillo, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://saalex.workable.com/jobs/F5253BFCEC?utm_source=zapply) |
 | **Cummins** | Customer Engineering Product Specialist | Minneapolis, MN, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2433581?utm_source=zapply) |
 | **BAE Systems** | Auxiliary Systems Specialist | Wallops Island, Virginia | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/130749BR/Auxiliary-Systems-Specialist?utm_source=zapply) |
 | **BAE Systems** | Web Dev/Enhancement Specialist: Springfield, VA or St Louis, MO | Springfield, Virginia | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/129804BR/Web-Dev-Enhancement-Specialist-Springfield-VA-or-St-Louis-MO?utm_source=zapply) |
 | **TD Bank** | Oracle Application DBA - Engineer I (US) | Charlotte North Carolina | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Charlotte-North-Carolina/Oracle-Application-DBA---Engineer-I--US-_R_1522963?utm_source=zapply) |
 | **GlobalFoundries** | Sr Process Integration Engineer (2027 New College Graduate) | USA - Vermont - Essex Junction | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Sr-Process-Integration-Engineer--2026-New-College-Graduate-_JR-2604916?utm_source=zapply) |
-| **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 | **Carnegie Mellon University** | Postdoctoral Fellow - Robotics Institute | Pittsburgh, PA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Fellow---Robotics-Institute_2023679?utm_source=zapply) |
 | **ABB** | R&D Associate Engineer - Power Electronics | Richmond, Virginia, United... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Richmond-Virginia-United-States-of-America/R-D-Associate-Engineer---Power-Electronics_JR00050116?utm_source=zapply) |
 | **Anthropic** | Policy Development, Technical AI Governance | New York City, NY | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/anthropic/jobs/5499863008?utm_source=zapply) |
@@ -421,7 +421,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 338 current opportunities from 108 companies**
+**🎯 342 current opportunities from 108 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
