@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-335-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-340-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-39-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-110-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TSC** | Junior Software Engineer (UAS) | Arlington, VA | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=zapply) |
+| **TSC** | Junior Software Engineer (UAS) | Arlington, VA | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=zapply) |
 | **Symbotic** | New Grad- Software Engineer, Platform | USA Wilmington,  MA - | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=zapply) |
 | **Guidehouse** | Software Developers | VA, McLean | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
@@ -181,7 +181,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Booz Allen Hamilton** | Information Security Risk Specialist | O'Fallon, IL | 30m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/OFallon-IL/Information-Security-Risk-Specialist_R0255907-1?utm_source=zapply) |
+| **Booz Allen Hamilton** | Information Security Risk Specialist | O'Fallon, IL | 12m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/OFallon-IL/Information-Security-Risk-Specialist_R0255907-1?utm_source=zapply) |
 | **BAE Systems** | Network Engineer_Voice & Video | Sterling, Virginia | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131259BR/Network-Engineer-Voice-Video?utm_source=zapply) |
 | **Parsons** | Wing Information Security Support (Located in Qatar) | Remote (Any Location), R185875 | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Qatar-_R185875?utm_source=zapply) |
 | **Trace3** | DevOps | United States | First seen 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/trace3/jobs/596239?gh_jid=596239&utm_source=zapply) |
@@ -219,7 +219,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **TSC** | Systems Engineer I | Huntsville, AL | 39m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Engineer-I_JR2780-1?utm_source=zapply) |
+| **TSC** | Systems Engineer I | Huntsville, AL | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Engineer-I_JR2780-1?utm_source=zapply) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670773781477394741?utm_source=zapply) |
 | **Boeing** | Software Systems Engineer (Associate or Experienced) | USA - Seal Beach, CA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Seal-Beach-CA/Software-Systems-Engineer--Associate-or-Experienced-_JR2026523046-1?utm_source=zapply) |
 | **Boeing** | Software Systems Engineer (Associate or Experienced) | USA - Colorado Springs, CO | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1?utm_source=zapply) |
@@ -245,7 +245,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Northrop Grumman** | 2027 Associate Engineer Systems / Engineer Systems | 5 Locations | 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Systems---Engineer-Systems_R10265364?utm_source=zapply) |
+| **S&P Global** | IMPACT Graduate - ETSS | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2?utm_source=zapply) |
+| **S&P Global** | IMPACT Graduate - Consulting - Houston | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Consulting---Houston_333547-2?utm_source=zapply) |
+| **S&P Global** | IMPACT Graduate - Product | TX - HOUSTON | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---Product_333546-1?utm_source=zapply) |
+| **Northrop Grumman** | 2027 Associate Engineer Systems / Engineer Systems | 5 Locations | 21m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Engineer-Systems---Engineer-Systems_R10265364?utm_source=zapply) |
 | **Microsoft** | Security Researcher | Redmond, Washington, United States | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557140343?utm_source=zapply) |
 | **Eurofins** | QC Sample Management Team Lead - (Night Shift, Tuesday - Saturday) | Rensselaer, NY | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169173919?utm_source=zapply) |
 | **Wellmark, Inc.** | Data Wrangler | Des Moines, IA | 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599?utm_source=zapply) |
@@ -268,8 +271,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GitLab** | Engineering & Product Enablement Partner | United States of America | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8998998002?utm_source=zapply) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002&utm_source=zapply) |
 | **Guidehouse** | Manual Tester | Remote | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/Manual-Tester_47083?utm_source=zapply) |
-| **Marvell** | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=zapply) |
 | **Arch Capital Group** | Claims Data Integrity and Quality Specialist | Home Base, NJ | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Home-Base-NJ/Claims-Data-Integrity-and-Quality-Specialist_R26_1397?utm_source=zapply) |
+| **Marvell** | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=zapply) |
 | **Tesla** | Paint Prepper | Pinellas Park, FL, United States | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293017?utm_source=zapply) |
 | **Accenture Federal Services** | Zero Trust Practitioner | Washington, DC | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/accenturefederalservices/jobs/4738360006?gh_jid=4738360006&utm_source=zapply) |
 | **Shield AI** | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA, US | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d?utm_source=zapply) |
@@ -280,7 +283,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BeyondTrust** | Security Researcher | Remote Canada  Remote United... | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/beyondtrust/jobs/8507063?utm_source=zapply) |
 | **CACI** | Software Tester | Washington, DC, US | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Washington-DC-US/Software-Tester_336392?utm_source=zapply) |
 | **Microsoft** | Solution Engineering-Apps & AI-CTJ-Secret | Reston, Virginia, United States | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557113765?utm_source=zapply) |
-| **BlackRock** | Engineering Team Lead - Aladdin Trader, Director | New York, NY | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Engineering-Team-Lead---Aladdin-Trader--Director_R267316?utm_source=zapply) |
 | **Vanguard** | AI Application Security, Specialist | Malvern, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Application-Security--Specialist_182582-1?utm_source=zapply) |
 | **TD Bank** | Mac OS Engineer I (US) | Mount Laurel, New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Mac-OS-Engineer-I--US-_R_1522527-1?utm_source=zapply) |
 | **TTM Technologies** | Front End Engineering 1st shift | San Jose, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Jose-CA/Front-End-Engineering-1st-shift_R19801?utm_source=zapply) |
@@ -307,7 +309,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Doctors Without Borders** | Development Officer, Foundations | New York, New York, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/msfcareers/jobs/5513919008?utm_source=zapply) |
 | **City of Philadelphia** | IT Command Center Technician | Philadelphia, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167704720?utm_source=zapply) |
 | **CACI** | Mission IT Operator | Las Cruces, NM, US | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Las-Cruces-NM-US/Mission-IT-Operator_336221?utm_source=zapply) |
-| **Sierra Nevada Corporation** | Digital Thread Project Engineer I | Lone Tree, CO | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/Digital-Thread-Project-Engineer-I_R0031078-1?utm_source=zapply) |
 | **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 | **Saalex Solutions** | Computer Systems Analyst I | Camarillo, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://saalex.workable.com/jobs/F5253BFCEC?utm_source=zapply) |
 | **Cummins** | Customer Engineering Product Specialist | Minneapolis, MN, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2433581?utm_source=zapply) |
@@ -421,7 +422,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 335 current opportunities from 110 companies**
+**🎯 340 current opportunities from 110 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
