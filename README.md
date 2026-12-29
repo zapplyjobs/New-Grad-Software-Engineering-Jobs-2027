@@ -244,7 +244,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Microsoft** | Security Researcher | Redmond, Washington, United States | 42m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557140343?utm_source=zapply) |
+| **Microsoft** | Security Researcher | Redmond, Washington, United States | 47m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557140343?utm_source=zapply) |
 | **Eurofins** | QC Sample Management Team Lead - (Night Shift, Tuesday - Saturday) | Rensselaer, NY | 3h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000169173919?utm_source=zapply) |
 | **Wellmark, Inc.** | Data Wrangler | Des Moines, IA | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599?utm_source=zapply) |
 | **LangChain** | Deployed Engineer (Early Career- SF) | San Francisco, CA | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522?utm_source=zapply) |
