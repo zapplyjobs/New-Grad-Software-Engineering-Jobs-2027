@@ -16,9 +16,9 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-350-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-347-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-44-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
-  <img src="https://img.shields.io/badge/Companies-136-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-133-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -72,9 +72,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Comcast** | VP1, Software Engineering-0076 | VA - Reston | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181?utm_source=zapply) |
 | **Goldman Sachs** | Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate - Seattle | Seattle, WA, United States | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635?utm_source=zapply) |
 | **Verkada** | Backend Engineer - Intercom | San Mateo, CA United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/verkada/jobs/5328023007?utm_source=zapply) |
+| **Symbotic** | New Grad- Software Engineer, Platform | USA Wilmington,  MA - | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=zapply) |
 | **TSC** | Junior Software Engineer (UAS) | Arlington, VA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=zapply) |
 | **PayPal** | Software Engineer | Chicago, Illinois, United... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Software-Engineer_R0139943?utm_source=zapply) |
-| **Symbotic** | New Grad- Software Engineer, Platform | USA Wilmington,  MA - | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=zapply) |
 | **Guidehouse** | Software Developers | VA, McLean | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
@@ -114,7 +114,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Base Power** | Software Engineer, Backend | Austin, TX | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410?utm_source=zapply) |
 | **Amentum** | Entry Level Software Engineer | VA-Dahlgren | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259?utm_source=zapply) |
 | **The Travelers Companies** | Software Engineer I - Personal Insurance | GA Atlanta | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Software-Engineer-I---Personal-Insurance_R-54117-1?utm_source=zapply) |
-| **Caterpillar** | Embedded Software Engineering Specialist | Mossville, Illinois | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mossville-Illinois/Embedded-Software-Engineering-Specialist_R0000410234?utm_source=zapply) |
 | **SAIC** | Junior Software Engineer | Reston, VA, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148?utm_source=zapply) |
 | **Goldman Sachs** | Engineering - Cloud Refstack - Software Engineer - Associate - Seattle | Seattle, WA, United States | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191632?utm_source=zapply) |
 | **BAE Systems** | Entry Level Software Engineer | San Diego, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/131147BR/Entry-Level-Software-Engineer?utm_source=zapply) |
@@ -187,7 +186,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **The Travelers Companies** | Data Engineer I (Databricks , AWS , AI) | CT - Hartford | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--Databricks---AWS---AI-_R-54250?utm_source=zapply) |
 | **Equinix** | AI/Machine Learning Experience Engineer | Dallas Infomart DAI | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://equinix.wd1.myworkdayjobs.com/External/job/Dallas-Infomart-Office-DAI/AI-Machine-Learning-Experience-Engineer_JR-164652?utm_source=zapply) |
 | **Amazon** | Data Engineer I, Veritas, Security Tools Foundation | Seattle, WA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation?utm_source=zapply) |
-| **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
+| **NVIDIA** | Research Scientist, Robotics Research -  PhD New College Grad 2027 | US, WA, Seattle | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792?utm_source=zapply) |
 | **Databricks** | Specialist Solutions Architect - Data Engineering (Digital Native Business) | United States | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002&utm_source=zapply) |
 | **Duolingo** | AI Research Engineer, New PhD Graduate | New York, NY | 2026-10-12 | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002&utm_source=zapply) |
 | **Schonfeld** | AI Engineer (Junior/Senior) | New York, New York, United States | 2026-04-30 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/schonfeld/jobs/7843962?utm_source=zapply) |
@@ -244,7 +243,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
 | **Rocket Lab** | Systems Engineer I | Tempe, AZ | 12h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8245055003?utm_source=zapply) |
-| **SpaceX** | Fluid Systems Engineer, Solar Cell Factory (Starlink) | Bastrop, TX | 21h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9000390002?gh_jid=9000390002&utm_source=zapply) |
+| **SpaceX** | Fluid Systems Engineer, Solar Cell Factory (Starlink) | Bastrop, TX | 22h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9000390002?gh_jid=9000390002&utm_source=zapply) |
 | **TSC** | Systems Engineer I | Huntsville, AL | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Engineer-I_JR2780-1?utm_source=zapply) |
 | **Voyager Technologies** | Systems Engineer | Littleton, CO | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009?utm_source=zapply) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7670773781477394741?utm_source=zapply) |
@@ -305,8 +304,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Vertiv** | Customer Engineer I - Syracuse, NY | Rochester, NY, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293588?utm_source=zapply) |
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, Colorado | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/132475BR/Engineer-I-Embedded-Software?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
-| **Aerospace Corporation** | 2027 Space Photovoltaics Engineering Scientist | El Segundo, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Space-Photovoltaics-Engineering-Scientist_R017597?utm_source=zapply) |
 | **GDIT** | Technical Control Specialist | USA TN Arnold AFB | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-TN-Arnold-AFB/Technical-Control-Specialist_RQ234520-2?utm_source=zapply) |
+| **Aerospace Corporation** | 2027 Space Photovoltaics Engineering Scientist | El Segundo, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Space-Photovoltaics-Engineering-Scientist_R017597?utm_source=zapply) |
 | **D. E. Shaw** | Founder's Office: InfoSec Generalist | New York | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/founder-s-office-infosec-generalist-5766?utm_source=zapply) |
 | **D. E. Shaw** | All Positions in Systems | New York | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/all-positions-in-systems-3480?utm_source=zapply) |
 | **Boom Supersonic** | Integration Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/545823c3-76b5-4a95-bbfc-3b3c07f65129?utm_source=zapply) |
@@ -336,7 +335,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Southaven, MS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002&utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Memphis, TN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002&utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
-| **BlackRock** | Engineering Team Lead - Aladdin Trader, Director | New York, NY | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Engineering-Team-Lead---Aladdin-Trader--Director_R267316?utm_source=zapply) |
 | **Vanguard** | AI Application Security, Specialist | Malvern, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Application-Security--Specialist_182582-1?utm_source=zapply) |
 | **TTM Technologies** | Front End Engineering 1st shift | San Jose, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Jose-CA/Front-End-Engineering-1st-shift_R19801?utm_source=zapply) |
 | **TD Bank** | Mac OS Engineer I (US) | Mount Laurel, New Jersey | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Mac-OS-Engineer-I--US-_R_1522527-1?utm_source=zapply) |
@@ -360,7 +358,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Carnegie Mellon University** | Postdoctoral Research Associate - Kenneth C. Griffin School of Computer Science - LTI | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Postdoctoral-Research-Associate---Kenneth-C-Griffin-School-of-Computer-Science---LTI_2025479?utm_source=zapply) |
 | **NVIDIA** | Developer Technology Engineer, AI - New College Grad 2026 | CA Santa Clara | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1?utm_source=zapply) |
 | **AeroVironment** | Junior Software Quality Engineer | San Diego, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522?utm_source=zapply) |
-| **Analog Devices** | Designer, PCB Layout Engineering | US, MA, Wilmington | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Designer--PCB-Layout-Engineering_R269963?utm_source=zapply) |
 | **TD Bank** | Oracle Application DBA - Engineer I (US) | Charlotte North Carolina | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Charlotte-North-Carolina/Oracle-Application-DBA---Engineer-I--US-_R_1522963?utm_source=zapply) |
 | **Saalex Solutions** | Computer Systems Analyst I | Camarillo, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://saalex.workable.com/jobs/F5253BFCEC?utm_source=zapply) |
 | **Cummins** | Customer Engineering Product Specialist | Minneapolis, MN, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2433581?utm_source=zapply) |
@@ -469,7 +466,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 350 current opportunities from 136 companies**
+**🎯 347 current opportunities from 133 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
