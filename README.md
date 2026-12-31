@@ -197,7 +197,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Parsons** | Wing Information Security Support (Located in Jordan) | Remote (Any Location), R190080 | First seen 5m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Jordan-_R190080?utm_source=zapply) |
+| **Parsons** | Wing Information Security Support (Located in Jordan) | Remote (Any Location), R190080 | First seen 10m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Wing-Information-Security-Support--Located-in-Jordan-_R190080?utm_source=zapply) |
 | **Bestgate Engineering** | Cleared Junior DevOps Engineer – Operations Support | Hanover, MD | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support?utm_source=zapply) |
 | **EAi Technologies** | Software Quality Assurance Engineer - Entry Level | Vienna, VA | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://eaiti.applytojob.com/apply/9fZhMKFkIW/Software-Quality-Assurance-Engineer-Entry-Level?utm_source=zapply) |
 | **SAIC** | Cybersecurity Instructor | Little Rock, AR, United States | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620330?utm_source=zapply) |
@@ -238,7 +238,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Wyetech** | Systems Engineering 1 | Annapolis Junction, MD | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://wyetech.applytojob.com/apply/ZgzS8AJXKp/Systems-Engineering-1?utm_source=zapply) |
 | **Rocket Lab** | Systems Engineer I | Tempe, AZ | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/rocketlab/jobs/8245055003?utm_source=zapply) |
-| **SpaceX** | Fluid Systems Engineer, Solar Cell Factory (Starlink) | Bastrop, TX | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9000390002?gh_jid=9000390002&utm_source=zapply) |
+| **SpaceX** | Fluid Systems Engineer, Solar Cell Factory (Starlink) | Bastrop, TX | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/9000390002?gh_jid=9000390002&utm_source=zapply) |
 | **Starbucks** | barista - Store# 78969, LAKE MEAD PKWY & BASIC RD-HENDERSON | 386 W Lake Mead Pkwy,... | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://starbucks.eightfold.ai/careers/job/481082792063?utm_source=zapply) |
 | **TSC** | Systems Engineer I | Huntsville, AL | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL/Systems-Engineer-I_JR2780-1?utm_source=zapply) |
 | **Voyager Technologies** | Systems Engineer | Littleton, CO | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009?utm_source=zapply) |
@@ -280,8 +280,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **GDIT** | Applications Developer - TS/SCI with Polygraph | USA VA McLean | 28m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565?utm_source=zapply) |
-| **Arkansas Children's** | Systems Analyst I — Accounting | Little Rock, R0025144 | First seen 18h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Systems-Analyst-I---Accounting_R0025144?utm_source=zapply) |
+| **GDIT** | Applications Developer - TS/SCI with Polygraph | USA VA McLean | 33m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565?utm_source=zapply) |
+| **Arkansas Children's** | Systems Analyst I — Accounting | Little Rock, R0025144 | First seen 19h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archildrens.wd1.myworkdayjobs.com/external_career_site/job/Little-Rock/Systems-Analyst-I---Accounting_R0025144?utm_source=zapply) |
 | **Shield AI** | External Job Title | San Diego, CA, US | 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/shield/fdbdca84-d11c-4f52-b0cd-64efd204d4d0?utm_source=zapply) |
 | **GDIT** | Information Assurance Analyst - Hickam AFB | USA HI Hickam AFB | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1?utm_source=zapply) |
 | **Bestgate Engineering** | Cleared Junior Front-End Developer | Annapolis Junction, MD | First seen 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bestgateengineering.applytojob.com/apply/ocwo5M153U/Cleared-Junior-FrontEnd-Developer?utm_source=zapply) |
