@@ -16,9 +16,9 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-294-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-295-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-35-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
-  <img src="https://img.shields.io/badge/Companies-112-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-113-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -154,7 +154,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 |---------|------|----------|--------|------|----------|
 | **Booz Allen Hamilton** | Data Scientist | Langley AFB, VA | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Langley-AFB-VA/Data-Scientist_R0254141-1?utm_source=zapply) |
 | **Booz Allen Hamilton** | Human Capital Data Analyst | Chantilly, VA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Chantilly-VA/Human-Capital-Data-Analyst_R0244767?utm_source=zapply) |
-| **Micron Technology** | New College Grad - AI Engineer | Boise, ID - ID1 | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/AI-Engineer_JR108949?utm_source=zapply) |
+| **Micron Technology** | New College Grad - AI Engineer | Boise, ID - ID1 | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---ID1/AI-Engineer_JR108949?utm_source=zapply) |
 | **Tesla** | Data Engineer | Austin, TX, United States | First seen 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/289873?utm_source=zapply) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405?utm_source=zapply) |
 | **Boston Dynamics** | Atlas Controls Reliability, Data Engineer | Waltham | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241?utm_source=zapply) |
@@ -278,10 +278,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TAP Engineering** | Junior Level CNO Developer | Hanover, MD | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer?utm_source=zapply) |
 | **GDIT** | Information Assurance Analyst - Hickam AFB | USA HI Hickam AFB | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Hickam-AFB/Information-Assurance-Associate---Hickam-AFB_RQ232022-1?utm_source=zapply) |
 | **Amentum** | HSPD-12 Security Specialist | VA-Alexandria | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Alexandria/HSPD-12-Security-Specialist_R0179276?utm_source=zapply) |
-| **ASM Global** | Command Center Operator | Wilkes Barre, PA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilkes-Barre-PA/Command-Center-Operator_R100127158?utm_source=zapply) |
 | **Simple AI** | Forward Deployed Engineer | San Francisco | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e?utm_source=zapply) |
 | **Boeing** | Cloud Analyst (Mid-Level or Senior) **Sign on Bonus Potential** | Berkeley, MO | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Analyst--Mid-Level-or-Senior----Sign-on-Bonus-Potential--_JR2026511579?utm_source=zapply) |
 | **Boeing** | Cloud Application Deployment and Migration Specialist (Mid-Level, Senior or Lead) **Sign on... | Berkeley, MO | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Cloud-Application-Deployment-and-Migration-Specialist--Mid-Level--Senior-or-Lead-_JR2026507046-1?utm_source=zapply) |
+| **ASM Global** | Command Center Operator | Wilkes Barre, PA | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilkes-Barre-PA/Command-Center-Operator_R100127158?utm_source=zapply) |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | USA - California - Santa Clara | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077?utm_source=zapply) |
 | **Commure** | Forward Deployed Engineer | Mountain View, CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0?utm_source=zapply) |
 | **General Atomics** | UAV Systems Specialist | Poway, California | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5241062&utm_source=zapply) |
@@ -296,6 +296,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, Colorado | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/132475BR/Engineer-I-Embedded-Software?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
 | **Aerospace Corporation** | 2027 Space Photovoltaics Engineering Scientist | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Space-Photovoltaics-Engineering-Scientist_R017597?utm_source=zapply) |
+| **Elevance Health** | Engineer I (US) | VA-NORFOLK | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326?utm_source=zapply) |
 | **D. E. Shaw** | Founder's Office: InfoSec Generalist | New York | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/founder-s-office-infosec-generalist-5766?utm_source=zapply) |
 | **D. E. Shaw** | All Positions in Systems | New York | First seen 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.deshaw.com/careers/all-positions-in-systems-3480?utm_source=zapply) |
 | **Boom Supersonic** | Integration Engineer (Early Career, Exceptional Talent) | Denver, CO | First seen 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ats.rippling.com/boom-supersonic/jobs/545823c3-76b5-4a95-bbfc-3b3c07f65129?utm_source=zapply) |
@@ -424,7 +425,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 294 current opportunities from 112 companies**
+**🎯 295 current opportunities from 113 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
