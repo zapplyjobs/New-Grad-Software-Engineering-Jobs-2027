@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-294-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-293-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-35-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-110-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -88,8 +88,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TSC** | Embedded Software Engineer | Huntsville, AL Discovery | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Huntsville-AL-Discovery/Junior-Embedded-Software-Engineer_JR2741?utm_source=zapply) |
 | **Comcast** | VP1, Software Engineering-0076 | VA - Reston | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/VP1--Software-Engineering-0076_R450181?utm_source=zapply) |
 | **Verkada** | Backend Engineer - Intercom | San Mateo, CA United States | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/verkada/jobs/5328023007?utm_source=zapply) |
-| **TSC** | Junior Software Engineer (UAS) | Arlington, VA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=zapply) |
 | **PayPal** | Software Engineer | Chicago, Illinois, United... | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Software-Engineer_R0139943?utm_source=zapply) |
+| **TSC** | Junior Software Engineer (UAS) | Arlington, VA | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896?utm_source=zapply) |
 | **Guidehouse** | Software Developers | VA, McLean | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Software-Developers_43164?utm_source=zapply) |
 | **Lockheed Martin** | Software Engineer - Early Career | Sunnyvale, CA | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477505006?utm_source=zapply) |
 | **Axon** | Full Stack Software Engineer I, Partner Portal & Admin | New York- | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8242783003?utm_source=zapply) |
@@ -251,8 +251,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **EliseAI** | Associate Solutions Engineer   Healthcare | New York City | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/dc9307ff-1924-4ba3-87c9-59cf56679d81?utm_source=zapply) |
-| **EliseAI** | Associate Solutions Engineer   Housing | New York City | 15h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/dbeae549-c62d-4f97-88ba-f697143c9b2f?utm_source=zapply) |
+| **EliseAI** | Associate Solutions Engineer   Healthcare | New York City | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/dc9307ff-1924-4ba3-87c9-59cf56679d81?utm_source=zapply) |
+| **EliseAI** | Associate Solutions Engineer   Housing | New York City | 16h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/EliseAI/dbeae549-c62d-4f97-88ba-f697143c9b2f?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -320,10 +320,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Arch Capital Group** | Claims Data Integrity and Quality Specialist | Home Base, NJ | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://archgroup.wd1.myworkdayjobs.com/careers/job/Home-Base-NJ/Claims-Data-Integrity-and-Quality-Specialist_R26_1397?utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Southaven, MS | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002&utm_source=zapply) |
 | **SpaceX** | Power Systems Specialist – Modeling & Studies | Memphis, TN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002&utm_source=zapply) |
+| **Aerospace Corporation** | 2027 Associate Astrodynamics Engineer, Multi-Target Mission Sequencing & Optimization | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Associate-Astrodynamics-Engineer--Multi-Target-Mission-Sequencing---Optimization_R017561?utm_source=zapply) |
+| **Aerospace Corporation** | X-ray Imaging Scientist | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/X-ray-Imaging-Scientist_R017358?utm_source=zapply) |
 | **Vanguard** | AI Application Security, Specialist | Malvern, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Application-Security--Specialist_182582-1?utm_source=zapply) |
 | **TTM Technologies** | Front End Engineering 1st shift | San Jose, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Jose-CA/Front-End-Engineering-1st-shift_R19801?utm_source=zapply) |
-| **Aerospace Corporation** | 2027 Tracking Architecture Engineer | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Tracking-Architecture-Engineer_R017539?utm_source=zapply) |
-| **Aerospace Corporation** | 2027 Associate Astrodynamics Engineer, Multi-Target Mission Sequencing & Optimization | El Segundo, CA | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Associate-Astrodynamics-Engineer--Multi-Target-Mission-Sequencing---Optimization_R017561?utm_source=zapply) |
 | **GE Aerospace** | Security Specialist - Key Management - GE Aerospace Research | Niskayuna | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/Security-Specialist---Key-Management---GE-Aerospace-Research_R5042176-1?utm_source=zapply) |
 | **Conagra Brands** | HR Systems Analyst | Omaha, Nebraska | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/HR-Technology-Analyst_Req-039549-1?utm_source=zapply) |
 | **Carnegie Mellon University** | Research Assistant - College of Engineering - Department of Biomedical Engineering | Pittsburgh, PA | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Research-Assistant---College-of-Engineering---Department-of-Biomedical-Engineering_2025516?utm_source=zapply) |
@@ -423,7 +423,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 294 current opportunities from 110 companies**
+**🎯 293 current opportunities from 110 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
