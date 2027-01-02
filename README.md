@@ -16,7 +16,7 @@
 <p align="center">🚀 Software engineering jobs for new graduates, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Software%20Jobs-297-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
+  <img src="https://img.shields.io/badge/Software%20Jobs-295-3FB950?style=flat&logo=briefcase" height="30" alt="Software Jobs">
   <img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineering-34-2F81F7?style=flat&logo=briefcase" height="30" alt="AI / ML Engineering">
   <img src="https://img.shields.io/badge/Companies-110-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -68,9 +68,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Tesla** | Software Engineer | Fremont, CA, United States | First seen 6h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287805?utm_source=zapply) |
 | **Boeing** | Real-Time Software Engineer - Simulation (Associate or Experienced) | USA - Richardson, TX | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1?utm_source=zapply) |
 | **OmegaHires** | Junior Java Developer | Alpharetta, GA | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://omegahires.applytojob.com/apply/zAHabdAKYI/Junior-Java-Developer?utm_source=zapply) |
-| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Enterprise & Wealth Application... | Wilmington, DE | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Enterprise---Wealth-Application-Development-_R92035?utm_source=zapply) |
-| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Consumer & Marketing Application... | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Consumer---Marketing-Application-Development-_R91881?utm_source=zapply) |
-| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Data Engineering) | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data-Engineering-_R91882?utm_source=zapply) |
+| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Commercial Application Development) | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Commercial-Application-Development-_R92468?utm_source=zapply) |
+| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Digital Banking Applications &... | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Digital-Banking-Applications---Platforms-_R91883?utm_source=zapply) |
+| **M&T Bank** | 2027 Technology Development Program - Software Engineering (Identity & Risk Technology) | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Full Stack Web Developer (WI) | WI | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=zapply) |
 | **Foxconn Industrial Internet - FII** | Full Stack Web Developer | Houston, TX | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://foxconnassemblyllc.applytojob.com/apply/ZNTL2DzCpx/Full-Stack-Web-Developer?utm_source=zapply) |
 | **Omniscius Consulting** | Junior Software Developer | Annapolis Junction, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://omnisciusconsulting.applytojob.com/apply/etgWr93wfb/Junior-Software-Developer?utm_source=zapply) |
@@ -276,7 +276,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bestgate Engineering** | Cleared Junior Front-End Developer | Annapolis Junction, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bestgateengineering.applytojob.com/apply/ocwo5M153U/Cleared-Junior-FrontEnd-Developer?utm_source=zapply) |
 | **TAP Engineering** | Entry Level CNO Developer | Hanover, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/Entry-Level-CNO-Developer?utm_source=zapply) |
 | **TAP Engineering** | Junior Level CNO Developer | Hanover, MD | First seen 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer?utm_source=zapply) |
-| **Guidehouse** | Pentest Operator | MD, Beltsville | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Beltsville/Pentest-Operator_41606?utm_source=zapply) |
 | **ASM Global** | Command Center Operator | Wilkes Barre, PA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://asmglobal.wd1.myworkdayjobs.com/careers/job/Wilkes-Barre-PA/Command-Center-Operator_R100127158?utm_source=zapply) |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | USA - California - Santa Clara | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077?utm_source=zapply) |
 | **Simple AI** | Forward Deployed Engineer | San Francisco | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/simple-ai/652b88c5-199e-41d1-86f6-c367d737a84e?utm_source=zapply) |
@@ -292,7 +291,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Wellmark, Inc.** | Data Wrangler | Des Moines, IA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599?utm_source=zapply) |
 | **LangChain** | Deployed Engineer (Early Career- SF) | San Francisco, CA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522?utm_source=zapply) |
 | **Agile Defense** | Information Assurance & Compliance Specialist I | Fort Bragg, NC | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/agile-defense/b314f9ae-2ab3-4c5f-94a8-46194cc4fe4e?utm_source=zapply) |
-| **Guidehouse** | Palantir Foundry Engineer I | TX San Antonio | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897?utm_source=zapply) |
 | **Vertiv** | Customer Engineer I - Syracuse, NY | Rochester, NY, United States | 5d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293588?utm_source=zapply) |
 | **BAE Systems** | Engineer I – Embedded Software | Broomfield, Colorado | 6d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.baesystems.com/global/en/job/132475BR/Engineer-I-Embedded-Software?utm_source=zapply) |
 | **Merck & Co.** | Associate Scientist, Post Doc Fellow- AI/ML for Protein Design | USA - Massachusetts - Cambridge | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1?utm_source=zapply) |
@@ -425,7 +423,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 297 current opportunities from 110 companies**
+**🎯 295 current opportunities from 110 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
