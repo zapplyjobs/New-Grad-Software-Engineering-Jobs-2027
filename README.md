@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Software Engineer | Fremont, CA, United States | First seen 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287805?utm_source=zapply) |
+| **Tesla** | Software Engineer | Fremont, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/287805?utm_source=zapply) |
 | **Boeing** | Real-Time Software Engineer - Simulation (Associate or Experienced) | USA - Richardson, TX | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1?utm_source=zapply) |
 | **OmegaHires** | Junior Java Developer | Alpharetta, GA | First seen 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://omegahires.applytojob.com/apply/zAHabdAKYI/Junior-Java-Developer?utm_source=zapply) |
 | **M&T Bank** | 2027 Technology Development Program - Software Engineering (Commercial Application Development) | Buffalo, NY | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Commercial-Application-Development-_R92468?utm_source=zapply) |
